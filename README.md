@@ -96,9 +96,9 @@ Full roadmap: [docs/ROADMAP.md](docs/ROADMAP.md)
 
 | Name | Role |
 |------|------|
-| Praveen Balaji G | _add role_ |
-| _Member 2_ | _add role_ |
-| _Member 3_ | _add role_ |
+| Praveen Balaji G | Team Lead 
+| Saranesh S
+| Nitish M
 
 ## License
 
