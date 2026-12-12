@@ -96,9 +96,9 @@ Full roadmap: [docs/ROADMAP.md](docs/ROADMAP.md)
 
 | Name | Role |
 |------|------|
-| Praveen Balaji G | Team Lead 
-| Saranesh S
-| Nitish M
+| Praveen Balaji G | Team Lead |
+| Saranesh S | AI & ML Engineer |
+| Nitish M | APP developer |
 
 ## License
 
